@@ -1,0 +1,17 @@
+{
+  "name": "rubiks-battlefield",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=@rubiks-battlefield/web",
+    "build": "npm run build --workspace=@rubiks-battlefield/web",
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "dependencies": {
+    "vitest": "^4.1.11"
+  }
+}
